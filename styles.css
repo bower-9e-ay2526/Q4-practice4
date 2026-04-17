@@ -1,0 +1,9 @@
+.container{
+    margin: 25px;
+    border: 2px solid rgb(67, 76, 134);
+    border-radius: 15px;
+    padding: 20px;
+    background-color: aliceblue;
+    padding: 20px;
+    text-align: center;
+}
